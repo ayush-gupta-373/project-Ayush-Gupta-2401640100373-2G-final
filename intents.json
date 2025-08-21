@@ -1,0 +1,64 @@
+{
+  "intents": [
+    {
+      "tag": "hi hello",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening"],
+      "responses": ["Hello! How can I help you?"]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["Tell me about admission", "Admission process", "How to get admission"],
+      "responses": ["Admission is based on merit and entrance tests."]
+    },
+    {
+      "tag": "courses course",
+      "patterns": ["Which courses course are available", "Tell me about your programs", "Available course courses"],
+      "responses": ["We offer B.Tech, M.Tech,  MBA, and MCA programs."]
+    },
+    {
+      "tag": "fees cost B.Tech btech Btech",
+      "patterns": ["What is the fee cost structure B.Tech", "Tell me the fees cost  B.Tech", "How much is the cost fee B.Tech"],
+      "responses": [" Fees per year for B.Tech is approximately 180300 INR"]
+    },
+    {
+      "tag": "fees MBA",
+      "patterns": ["What is the fee structure MBA", "Tell me the fees MBA", "How much is the fee MBA"],
+      "responses": [" Fees per year for MBA is approximately 160300 INR"]
+    },
+    {
+      "tag": "fees M.Tech",
+      "patterns": ["What is the fee structure M.Tech", "Tell me the fees M.Tech", "How much is the fee M.Tech"],
+      "responses": [" Fees per year for M.Tech is approximately 180300 INR"]
+    },
+    {
+      "tag": "fees MCA",
+      "patterns": ["What is the fee structure MCA", "Tell me the fees MCA", "How much is the fee MCA"],
+      "responses": [" Fees per year for MCA is approximately 150300 INR"]
+    },
+    {
+      "tag": "helpline number",
+      "patterns": ["What is the helpline number?", "Tell me the helpline number", "Helpline contact"],
+      "responses": ["The helpline number is 7670998888."]
+    },
+    {
+      "tag":" why this college",
+      "patterns": ["Why this college?", "What is special about this college?", "Why should I choose this college?"],
+      "responses": ["This college has a great reputation, experienced faculty, and excellent placement opportunities."]
+    },
+    {
+      "tag": "About PSIT",
+      "patterns": ["Tell me about PSIT", "What is PSIT?", "Information about PSIT"],
+      "responses": ["PSIT is a premier institution offering quality education in various fields."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you", "Goodbye"],
+      "responses": ["Goodbye!", "See you later!", "Have a great day!"]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["who are eligible for admission?", "What are the eligibility criteria?", "How can I check my eligibility?"],
+      "responses": ["minimum eligibility criteria include 60% marks in 10+2 for undergraduate programs and a relevant bachelor's degree for postgraduate programs."]
+    }
+  ]
+}
